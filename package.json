@@ -1,0 +1,17 @@
+{
+  "name": "postman",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+  "test:api": "newman run \"Ecom Api.postman_collection.json\" -e \"Ecom.postman_environment.json\" -r cli,htmlextra --reporter-htmlextra-export reports/report.html"
+},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "description": "",
+  "devDependencies": {
+    "newman": "^6.2.2",
+    "newman-reporter-htmlextra": "^1.23.1"
+  }
+}
